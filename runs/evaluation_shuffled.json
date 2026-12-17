@@ -1,0 +1,136 @@
+{
+  "specificity": [
+    {
+      "target": "NRAS",
+      "auc_generated": 0.4783589932163066,
+      "auc_real_heldout": 0.6164383561643836,
+      "n_gen": 512
+    },
+    {
+      "target": "TERRA",
+      "auc_generated": 0.4974902745627572,
+      "auc_real_heldout": 0.7362068965517241,
+      "n_gen": 512
+    },
+    {
+      "target": "EWSR1",
+      "auc_generated": 0.4507261927726337,
+      "auc_real_heldout": 0.6618452584731257,
+      "n_gen": 512
+    },
+    {
+      "target": "AKTIP",
+      "auc_generated": 0.5004077047968107,
+      "auc_real_heldout": 0.6412037037037037,
+      "n_gen": 512
+    },
+    {
+      "target": "Zika_NS5",
+      "auc_generated": 0.4508798431685386,
+      "auc_real_heldout": 0.5204739139472043,
+      "n_gen": 509
+    },
+    {
+      "target": "Zika3PrimeUTR",
+      "auc_generated": 0.49554016364454734,
+      "auc_real_heldout": 0.5718283582089552,
+      "n_gen": 512
+    },
+    {
+      "target": "FGFR",
+      "auc_generated": 0.4557837215470679,
+      "auc_real_heldout": 0.5843790972092151,
+      "n_gen": 512
+    },
+    {
+      "target": "KLF6_mut",
+      "auc_generated": 0.4588591901363169,
+      "auc_real_heldout": 0.5407130281690141,
+      "n_gen": 512
+    },
+    {
+      "target": "BCL_XL",
+      "auc_generated": 0.5390091507523148,
+      "auc_real_heldout": 0.6131368631368631,
+      "n_gen": 512
+    },
+    {
+      "target": "BCL_XL_SS",
+      "auc_generated": 0.499512524683282,
+      "auc_real_heldout": 0.6961659663865546,
+      "n_gen": 511
+    },
+    {
+      "target": "RRE2B",
+      "auc_generated": 0.44467472029320987,
+      "auc_real_heldout": 0.5246300805394268,
+      "n_gen": 512
+    },
+    {
+      "target": "RRE2B_MeA",
+      "auc_generated": 0.42778139467592596,
+      "auc_real_heldout": 0.5814106789716545,
+      "n_gen": 512
+    },
+    {
+      "target": "HIV_SL3",
+      "auc_generated": 0.4825053650655864,
+      "auc_real_heldout": 0.4865134865134865,
+      "n_gen": 512
+    },
+    {
+      "target": "PreQ1",
+      "auc_generated": 0.433061173874383,
+      "auc_real_heldout": 0.6039868152566316,
+      "n_gen": 511
+    },
+    {
+      "target": "SAM_ll",
+      "auc_generated": 0.45026594229492056,
+      "auc_real_heldout": 0.7574460801095515,
+      "n_gen": 511
+    },
+    {
+      "target": "ZTP",
+      "auc_generated": 0.48078292380910775,
+      "auc_real_heldout": 0.5479516559409825,
+      "n_gen": 511
+    },
+    {
+      "target": "TPP",
+      "auc_generated": 0.595696850142458,
+      "auc_real_heldout": 0.5928639261972595,
+      "n_gen": 511
+    },
+    {
+      "target": "Glutamine_RS",
+      "auc_generated": 0.4268248255851338,
+      "auc_real_heldout": NaN,
+      "n_gen": 512
+    },
+    {
+      "target": "MALAT1",
+      "auc_generated": 0.539892176247428,
+      "auc_real_heldout": 0.684434270765206,
+      "n_gen": 512
+    },
+    {
+      "target": "ENE_A9",
+      "auc_generated": 0.4504901901684671,
+      "auc_real_heldout": 0.6004728132387707,
+      "n_gen": 512
+    }
+  ],
+  "distribution": {
+    "n": 10232,
+    "unique": 0.9981430805316653,
+    "exact_copies": 0.0,
+    "nn_tanimoto_median": 0.24074074074074073,
+    "frac_near_duplicate": 0.0026666666666666666,
+    "scaffolds": 2402,
+    "mw": 315.04800000000006,
+    "qed": 0.5793568800831179
+  },
+  "cfg_scale": 2.0,
+  "ckpt": "runs/finetune.pt"
+}

@@ -1,0 +1,50 @@
+{
+  "PreQ1": {
+    "pdb": "3FU2",
+    "ligand": "PRF",
+    "n_act": 147,
+    "n_dec": 437,
+    "median_active": -7.97719,
+    "median_inactive": -6.57814,
+    "auroc": 0.5839287660144148,
+    "ef1": 0.0,
+    "ef5": 1.3699272812573307,
+    "trustworthy": true
+  },
+  "SAM_ll": {
+    "pdb": "2QWY",
+    "ligand": "SAM",
+    "n_act": 145,
+    "n_dec": 443,
+    "median_active": -25.8785,
+    "median_inactive": -23.7145,
+    "auroc": 0.675130380633611,
+    "ef1": 1.3517241379310345,
+    "ef5": 2.0975029726516055,
+    "trustworthy": true
+  },
+  "ZTP": {
+    "pdb": "5BTP",
+    "ligand": "AMZ",
+    "n_act": 150,
+    "n_dec": 441,
+    "median_active": -12.166599999999999,
+    "median_inactive": -10.2211,
+    "auroc": 0.6312018140589569,
+    "ef1": 2.6266666666666665,
+    "ef5": 1.7073333333333336,
+    "trustworthy": true
+  },
+  "TPP": {
+    "pdb": "2GDI",
+    "ligand": "TPP",
+    "n_act": 148,
+    "n_dec": 440,
+    "median_active": -23.48255,
+    "median_inactive": -22.48765,
+    "auroc": 0.5429361179361181,
+    "ef1": 2.6486486486486487,
+    "ef5": 1.917986952469711,
+    "trustworthy": false
+  }
+}

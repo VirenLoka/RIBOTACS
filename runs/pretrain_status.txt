@@ -1,0 +1,10 @@
+  pretrain(ChEMBL)  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100.0%  40000/40000
+  elapsed 01:09:16   eta 00:00:00    9.62 it/s   355.07K tok/s
+  loss  0.6643   ema  0.6535   best  0.5920   lr 0.00e+00   |g|  0.529
+  val   0.6523   best_val  0.6388   epoch  8.05   seen 20.48M   gpu 13.39 GB
+  loss 0.592 ▄▃▄▅▃▁▅▅█▃▄▄▄▃▃▃▇▅▄▅▄▂▆▂▆▅▄▄▄▃▄▂▆▅▇▃▄▁▂▂▂▃▄▃▅▇▅▆▂▅▆▃▄▄▄▄▃▃▄▆▄▆▅▅ 0.716
+  sampled: valid 1.00  uniq 1.00  nontrivial 256/256  MW 372  QED 0.53  e.g. O=C1C#CC(c2ccccc2C2C=S3C=CC=C23)=CC=CN1
+  · [00:41:40] new best val_loss 0.6762 (step 24000)
+  · [00:48:33] new best val_loss 0.6437 (step 28000)
+  · [00:55:17] new best val_loss 0.6425 (step 32000)
+  · [01:02:15] new best val_loss 0.6388 (step 36000)

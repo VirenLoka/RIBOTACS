@@ -1,0 +1,89 @@
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtualenvs
+.venv/
+venv/
+env/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# ---------------------------------------------------------------------------
+# Vendored upstream repos (each carries its own .git — clone them, don't commit)
+#   RiNALMo:     https://github.com/lbcb-sci/RiNALMo
+#   data/ROBIN:  the ROBIN dataset release
+# ---------------------------------------------------------------------------
+RiNALMo/
+data/ROBIN/
+
+# ---------------------------------------------------------------------------
+# Downloaded source data (re-fetchable, hundreds of MB)
+# ---------------------------------------------------------------------------
+data/chembl/*.gz
+data/chembl/*.txt
+data/chembl/*.csv
+!data/chembl/.gitkeep
+
+# RCSB structure cache
+data/pdb_cache/*
+!data/pdb_cache/.gitkeep
+
+# ---------------------------------------------------------------------------
+# Derived corpora — regenerate with scripts/prepare_corpus.py + make_split.py
+# vocab.json and split.npz are kept: small, and needed to reproduce a run.
+# ---------------------------------------------------------------------------
+data/corpus/*.npy
+
+# Precomputed RNA embeddings — regenerate with scripts/extract_rna_embeddings.py
+embeddings/*.pkl
+embeddings/*.npy
+embeddings/*.pt
+!embeddings/.gitkeep
+
+# rDock cavity/grid files — regenerate with rbcavity from receptor + system.prm
+data/rdock/**/*.as
+data/rdock/**/*.grd
+
+# Docking run output
+data/rdock/**/*_out.sd*
+*.sd.gz
+
+# ---------------------------------------------------------------------------
+# Model checkpoints (~170 MB each). Metrics/history JSON in runs/ are kept.
+# ---------------------------------------------------------------------------
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# ---------------------------------------------------------------------------
+# Logs, scratch, OS/editor cruft
+# ---------------------------------------------------------------------------
+*.log
+nohup.out
+slurm-*.out
+wandb/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# ---------------------------------------------------------------------------
+# Secrets
+# ---------------------------------------------------------------------------
+.env
+.env.*
+*.pem
+*.key

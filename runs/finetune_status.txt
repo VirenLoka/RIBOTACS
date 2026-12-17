@@ -1,0 +1,10 @@
+  finetune(ROBIN)  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100.0%  6000/6000
+  elapsed 00:09:55   eta 00:00:00   10.07 it/s   193.99K tok/s
+  loss  0.4276   ema  0.3766   best  0.3136   lr 5.00e-05   |g|  0.566
+  val     --     best_val    --     epoch 591.68   seen 1.54M   gpu  8.47 GB
+  loss 0.314 ▄▆▁▅▂▄▄▃▂▄▂▁▃▃▅▅▃▃▂▄▃▅▆▄▅▄▄▅▃▄▅▅▃▂█▄▆▄▄▃▃▂▃▂▃▃▄▂▃▅▂▁▃▃▃▅▅▃▃▁▂▃▁▆ 0.463
+  specificity gap +0.0100 (ceiling-equivalent ~0.616 AUROC)
+  · [00:04:56] step 3000: specificity gap +0.0109
+  · [00:06:29] step 4000: specificity gap +0.0096
+  · [00:08:22] step 5000: specificity gap +0.0099
+  · [00:09:55] step 6000: specificity gap +0.0100

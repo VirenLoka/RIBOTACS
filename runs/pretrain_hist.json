@@ -1,0 +1,102 @@
+[
+  {
+    "step": 4000,
+    "val_loss": 1.0631317347288132,
+    "valid": 1.0,
+    "unique": 0.9921875,
+    "n_nontrivial": 253,
+    "mw": 293.798,
+    "qed": 0.4188877705531708,
+    "example": "CNC(CNCC1C=CCCC1C)=C(Cl)C1(C)C=CC=NC1=O"
+  },
+  {
+    "step": 8000,
+    "val_loss": 0.8233366757631302,
+    "valid": 1.0,
+    "unique": 1.0,
+    "n_nontrivial": 256,
+    "mw": 332.42600000000016,
+    "qed": 0.41380039809818747,
+    "example": "CC=C1CCN=C(C)OCCC=C1NC(=O)N[C@@H]1CCCCC(=O)C1"
+  },
+  {
+    "step": 12000,
+    "val_loss": 0.767312079668045,
+    "valid": 1.0,
+    "unique": 1.0,
+    "n_nontrivial": 255,
+    "mw": 312.31100000000004,
+    "qed": 0.4909980677338223,
+    "example": "O=C(O)C=C(CNNC=NC=CC=NN1C=CC(F)=CC1)CC1CC1"
+  },
+  {
+    "step": 16000,
+    "val_loss": 0.7245949357748032,
+    "valid": 1.0,
+    "unique": 1.0,
+    "n_nontrivial": 255,
+    "mw": 341.3430000000001,
+    "qed": 0.4760834720882472,
+    "example": "COC=CC=C(C=CO)CC=C(N)C(=O)C=C1C=CC=CC1=NN=CCC(=O)CCN(C)C(=N)O"
+  },
+  {
+    "step": 20000,
+    "val_loss": 0.7008275762200356,
+    "valid": 1.0,
+    "unique": 1.0,
+    "n_nontrivial": 256,
+    "mw": 351.4810000000001,
+    "qed": 0.48885641866474183,
+    "example": "O=CC(=O)NCC1CNC2CC1NCCOCC21CCCC1"
+  },
+  {
+    "step": 24000,
+    "val_loss": 0.6762382909655571,
+    "valid": 1.0,
+    "unique": 1.0,
+    "n_nontrivial": 255,
+    "mw": 343.21000000000004,
+    "qed": 0.483349744275375,
+    "example": "CC(=O)C1=CC(N(C)OC2=CO2)=CC(=O)OC(C)CC=c2cc(F)ccc2=N1"
+  },
+  {
+    "step": 28000,
+    "val_loss": 0.6436997652053833,
+    "valid": 1.0,
+    "unique": 1.0,
+    "n_nontrivial": 256,
+    "mw": 353.6490000000001,
+    "qed": 0.4362616625398502,
+    "example": "O=C1C2=C(C=CC3=CCC(=NNC=C3)C2)N1CC1CCCCC1"
+  },
+  {
+    "step": 32000,
+    "val_loss": 0.6424592435359955,
+    "valid": 1.0,
+    "unique": 1.0,
+    "n_nontrivial": 255,
+    "mw": 370.4290000000001,
+    "qed": 0.4440878805827212,
+    "example": "O=C(NCC(CCO)c1ccc(F)cc1)C1=CC=CCS1"
+  },
+  {
+    "step": 36000,
+    "val_loss": 0.6388007327914238,
+    "valid": 1.0,
+    "unique": 1.0,
+    "n_nontrivial": 256,
+    "mw": 369.53450000000015,
+    "qed": 0.4861151436855944,
+    "example": "C=NC(=CC=CCl)/C=C/C(=O)C(Br)=CC=Cc1cnc(Br)o1"
+  },
+  {
+    "step": 40000,
+    "val_loss": 0.6522963047027588,
+    "valid": 1.0,
+    "unique": 1.0,
+    "n_nontrivial": 256,
+    "mw": 372.12400000000014,
+    "qed": 0.5334450203549088,
+    "example": "O=C1C#CC(c2ccccc2C2C=S3C=CC=C23)=CC=CN1"
+  }
+]
